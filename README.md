@@ -6,7 +6,7 @@ do not know what Sisu is for, this script is probably not something you are look
 ## Features
 
 Currently, the script generates the following:
-- A JSON-form dump of all completed courses and their information.
+- A JSON-form dump of all completed courses and their information (contains name, code, credits, date, grade, and a boolean pass/fail field).
 - A CSV-form dump of the above.
 - A primitive bar chart with grades as rows and numbers of courses with that grade as bar widths:
   ```
